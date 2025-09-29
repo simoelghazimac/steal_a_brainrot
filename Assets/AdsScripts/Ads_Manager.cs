@@ -258,7 +258,7 @@ public class Ads_Manager : MonoBehaviour
                     if (!isAdmobBanner)
                     {
                         InitializeSmallBanner();
-                    //    InitializeSmallBanner2();
+                        InitializeSmallBanner2();
                         InitializeMediumBanner();
                     }
                 //    InitializeSmallBanner2();

@@ -450,7 +450,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 825035566505390356, guid: b038ca89d1001dd498bf39b2c03014a2, type: 3}
       propertyPath: isAdmobBanner
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 825035566505390356, guid: b038ca89d1001dd498bf39b2c03014a2, type: 3}
       propertyPath: _BannerPosition
@@ -470,7 +470,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 825035566505390356, guid: b038ca89d1001dd498bf39b2c03014a2, type: 3}
       propertyPath: ADMOB_ID.ADMOB_BANNER_AD_ID
-      value: ca-app-pub-6263347419612757/9808439079
+      value: //ca-app-pub-6263347419612757/9808439079
       objectReference: {fileID: 0}
     - target: {fileID: 3667533996258702205, guid: b038ca89d1001dd498bf39b2c03014a2, type: 3}
       propertyPath: m_LocalPosition.x
