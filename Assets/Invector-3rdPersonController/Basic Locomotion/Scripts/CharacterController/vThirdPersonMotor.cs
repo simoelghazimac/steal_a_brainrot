@@ -621,6 +621,10 @@ namespace Invector.vCharacterController
             // trigger die animation            
             if (deathBy == DeathBy.Animation || deathBy == DeathBy.AnimationWithRagdoll)
             {
+                //Riding
+                if (PlayerRides.instance)
+                    if (PlayerRides.instance.riding)
+                        return;
                 animator.SetBool("isDead", true);
             }
         }

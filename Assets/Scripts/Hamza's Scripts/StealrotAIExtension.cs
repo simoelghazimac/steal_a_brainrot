@@ -36,6 +36,13 @@ public class StealrotAIExtension : MonoBehaviour
 
     public float timeToDeactiveBrainrot;
 
+
+    public float minWaitTime;   // how long to wait before going to house
+    public float maxWaitTime;   // how long to wait before going to house
+
+    private float waitTime;   // how long to wait before going to house
+    public float waitTimer;
+
     void Start()
     {
         ai = GetComponent<vSimpleMeleeAI_Controller>();
@@ -46,8 +53,7 @@ public class StealrotAIExtension : MonoBehaviour
             targetBrainrot = GetComponentInChildren<Brainrot>();
             ThrowBrainrotForcefully();
         }
-
-
+        ResetWaitTime();
     }
 
     void Update()
@@ -109,7 +115,17 @@ public class StealrotAIExtension : MonoBehaviour
                 float dist = Vector3.Distance(transform.position, AIStealingManager.instance.houseObjects[0].transform.position);
                 if (dist < houseDetectionRadius)
                 {
-                    GoToHouse();
+                    if (waitTimer > 0f)
+                    {
+                        waitTimer -= Time.deltaTime;
+
+                        if (waitTimer <= 0f)
+                        {
+                            GoToHouse(); // call when timer hits zero
+                        }
+                    }
+
+                //    GoToHouse();
                     //hasVisitedHouse = true;
                 }
             }
@@ -178,6 +194,12 @@ public class StealrotAIExtension : MonoBehaviour
         ai.RemoveCurrentTarget();
         ai.SetCurrentTarget(AIStealingManager.instance.houseObjects[0].transform);
         ai.currentState = AIStates.Chase;
+        ResetWaitTime();
+    }
+    public void ResetWaitTime()
+    {
+        waitTime = Random.Range(minWaitTime, maxWaitTime);
+        waitTimer = waitTime;
     }
     float tempTime;
     void PerformSteal()
@@ -190,6 +212,12 @@ public class StealrotAIExtension : MonoBehaviour
         Debug.Log($"{gameObject.name} stole {targetBrainrot.name}");
         ResetTime();
         Invoke("DecreaseTime", 1);
+
+        StealrotAIExtension[] ais = GameObject.FindObjectsOfType<StealrotAIExtension>();
+        foreach(StealrotAIExtension ai in ais)
+        {
+            ai.ResetWaitTime();
+        }
     }
     public void ResetTime()
     {

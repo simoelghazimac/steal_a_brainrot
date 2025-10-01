@@ -4,6 +4,7 @@ using UnityEngine;
 namespace Invector.vCharacterController
 {
     using System.Collections;
+    using Unity.VisualScripting;
     using vEventSystems;
     public class vThirdPersonAnimator : vThirdPersonMotor
     {
@@ -119,7 +120,9 @@ namespace Invector.vCharacterController
             {
                 return;
             }
-
+            //Riding
+            if (PlayerRides.instance.riding)
+                return;
             animator.SetBool(vAnimatorParameters.IsStrafing, isStrafing);
             animator.SetBool(vAnimatorParameters.IsSprinting, isSprinting);
             animator.SetBool(vAnimatorParameters.IsSliding, isSliding && !isRolling);

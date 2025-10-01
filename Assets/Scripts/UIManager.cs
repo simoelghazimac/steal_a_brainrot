@@ -11,6 +11,7 @@ public class UIManager : MonoBehaviour
     public GameObject sell;
     public GameObject steal;
     public GameObject unlockHouse;
+    public GameObject unlockThis;
 
 
     [Header("           Misc. References")]
@@ -18,6 +19,7 @@ public class UIManager : MonoBehaviour
     public GameObject coinAttraction;
     public Image lockCircle;
     public Text stealingText, stolenText,baseUnlcokingMessageText,baseUnlockedMessageText;
+    public GameObject spinWheelPanel;
 
     [Header("           Ads Panel. References")]
     public GameObject likeAdsPanel;
@@ -102,8 +104,9 @@ public class UIManager : MonoBehaviour
     }
     void DecreaseTime()
     {
-        if (PlayerPrefs.GetInt("RemoveAds") == 1)
+        if (PlayerPrefs.GetInt("RemoveAds") == 1 || PlayerPrefs.GetInt("NoIdleAds") == 1)
             return;
+
         idleAdTime--;
         if (idleAdTime == 0)
         {
@@ -161,6 +164,24 @@ public class UIManager : MonoBehaviour
                 }
             }
         }
+    }
+    public void UnlockThisBrainrot()
+    {
+        if(Ads_Manager.instance)
+        {
+            Ads_Manager.instance.ShowRewardedVideo(TempMethodForUnlockingCharacter);
+        }
+    }
+    void TempMethodForUnlockingCharacter()
+    {
+        if (Player.instance.currentBrainrot)
+        {
+            Player.instance.currentBrainrot.GetComponent<Brainrot>().enabled = true;
+            Player.instance.currentBrainrot.GetComponent<Brainrot>().BuyCharacter();
+            Player.instance.currentBrainrot.GetComponent<Brainrot>().EnableTriggerCollider(false);
+            unlockThis.SetActive(false);
+        }
+        AIStealingManager.instance.RefreshHouseObjectList();   //yo
     }
     public void SellBrainrot()
     {
@@ -248,9 +269,32 @@ public class UIManager : MonoBehaviour
     }
     void GiveFreeCash()
     {
-        RCC_PlayerPrefsX.SetLong("PlayerCurrency", RCC_PlayerPrefsX.GetLong("PlayerCurrency") + 500);
+        RCC_PlayerPrefsX.SetLong("PlayerCurrency", RCC_PlayerPrefsX.GetLong("PlayerCurrency") * 2);
         coinAttraction.SetActive(false);
         coinAttraction.SetActive(true);
+    }
+
+    public void AdsDelay()
+    {
+        if (ads)
+        {
+            ads.ShowRewardedVideo(GiveAdsDelay);
+        }
+    }
+    void GiveAdsDelay()
+    {
+        startingTime = startingTime + 15;
+    }
+    public void xMultiplier()
+    {
+        if (ads)
+        {
+            ads.ShowRewardedVideo(Give2xMultiplier);
+        }
+    }
+    void Give2xMultiplier()
+    {
+
     }
     public void BackHouse()
     {

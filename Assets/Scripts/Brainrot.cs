@@ -218,7 +218,7 @@ public class Brainrot : MonoBehaviour
             if (isLast)
             {
                 PlayerPrefs.SetInt("LastReached", 1);
-                Invoke("TempMethod", 2.0f);
+                Invoke("TempMethod", 5.0f);
             }
             if (PlayerPrefs.GetInt("LastReached") == 1)
             {

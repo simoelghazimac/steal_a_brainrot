@@ -103,7 +103,7 @@ public class Menu : MonoBehaviour
     }
     void GiveFreeCash()
     {
-        RCC_PlayerPrefsX.SetLong("PlayerCurrency", RCC_PlayerPrefsX.GetLong("PlayerCurrency") + 500);
+        RCC_PlayerPrefsX.SetLong("PlayerCurrency", RCC_PlayerPrefsX.GetLong("PlayerCurrency") * 2);
         coinAttraction.SetActive(false);
         coinAttraction.SetActive(true);
     }

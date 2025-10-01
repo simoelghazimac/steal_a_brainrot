@@ -38,6 +38,9 @@ TagManager:
   - UnlockHouseCollider
   - BuyCharacterTrigger
   - inside
+  - Animal
+  - UnlockWithVideoCollider
+  - SpinWheelCollider
   layers:
   - Default
   - TransparentFX

@@ -2301,7 +2301,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1428434580, guid: 9e758c11c13349e46aba3ac859bd49e0, type: 3}
+  m_Sprite: {fileID: 21300000, guid: ff3408015b71eec459bb7c8b4184a4a8, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -3572,7 +3572,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1428434580, guid: 9e758c11c13349e46aba3ac859bd49e0, type: 3}
+  m_Sprite: {fileID: 21300000, guid: ff3408015b71eec459bb7c8b4184a4a8, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -6227,7 +6227,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &569874496
 RectTransform:
   m_ObjectHideFlags: 0
@@ -10448,8 +10448,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0.5}
   m_AnchorMax: {x: 1, y: 0.5}
-  m_AnchoredPosition: {x: -272, y: 0}
-  m_SizeDelta: {x: 358, y: 338}
+  m_AnchoredPosition: {x: -186, y: 0}
+  m_SizeDelta: {x: 214.8, y: 202.8}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &815649821
 MonoBehaviour:
@@ -10804,7 +10804,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1428434580, guid: 9e758c11c13349e46aba3ac859bd49e0, type: 3}
+  m_Sprite: {fileID: 21300000, guid: ff3408015b71eec459bb7c8b4184a4a8, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -18772,8 +18772,8 @@ MonoBehaviour:
     modelPrefab: {fileID: 1236379578}
     videosRequired: 2
   - wantBuyButton: 1
-    inappString: lastralaleritos
-    name: Las Tralaleritas
+    inappString: lostralaleritos
+    name: Los Tralaleritos
     price: $ 150 Million
     incomePerSec: $ 650K per second
     rarity: Secret

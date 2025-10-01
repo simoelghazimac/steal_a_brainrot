@@ -104,6 +104,23 @@ public class Player : MonoBehaviour
                 scr.UpdateUI();
             }
         }
+
+        if (other.gameObject.tag == "UnlockWithVideoCollider")
+        {
+            if (UIManager.instance)
+            {
+                UIManager.instance.unlockThis.SetActive(true);
+                Player.instance.currentBrainrot = other.GetComponentInParent<Brainrot>().gameObject;
+            }
+        }
+        if (other.gameObject.tag == "SpinWheelCollider")
+        {
+            if (UIManager.instance)
+            {
+                UIManager.instance.spinWheelPanel.SetActive(true);
+                UIManager.instance.SetTime(0.1f);
+            }
+        }
     }
     void SetPriceToBuyThisBrainrot(Transform collider)
     {
@@ -138,6 +155,13 @@ public class Player : MonoBehaviour
             if (UIManager.instance)
             {
                 UIManager.instance.unlockHouse.SetActive(false);
+            }
+        }
+        if (other.gameObject.tag == "UnlockWithVideoCollider")
+        {
+            if (UIManager.instance)
+            {
+                UIManager.instance.unlockThis.SetActive(false);
             }
         }
     }

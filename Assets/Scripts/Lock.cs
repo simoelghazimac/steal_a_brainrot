@@ -133,7 +133,6 @@ public class Lock : MonoBehaviour
         }
         Invoke("MakeTempTrue", 10f);
     }
-
     void MakeTempTrue()
     {
         temp = true;

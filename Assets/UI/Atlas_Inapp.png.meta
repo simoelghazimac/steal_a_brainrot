@@ -152,7 +152,7 @@ TextureImporter:
         width: 103
         height: 90
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -173,7 +173,7 @@ TextureImporter:
         width: 389
         height: 143
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -181,6 +181,69 @@ TextureImporter:
       bones: []
       spriteID: b221acbb71e970a48ac5edfc203d0e42
       internalID: 643096626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Inapp_SpinWheel
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 119
+        width: 843
+        height: 844
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6fd64b3e5c62ad479f65ccd8a64d921
+      internalID: -1300945570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Inapp_SpinBtn
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 549
+        width: 387
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 623407750c27cdf45aad8fd0d8823704
+      internalID: -1071225766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Inapp_Knob
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 384
+        width: 124
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66fbd2a0089fa3b478e04553f856f387
+      internalID: 243480850
       vertices: []
       indices: 
       edges: []
@@ -198,6 +261,9 @@ TextureImporter:
     nameFileIdTable:
       Atlas_Inapp_BuyNow: 643096626
       Atlas_Inapp_Cross: 1662097665
+      Atlas_Inapp_Knob: 243480850
+      Atlas_Inapp_SpinBtn: -1071225766
+      Atlas_Inapp_SpinWheel: -1300945570
       Atlas_Inapp_UnlockEverything: -871015507
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

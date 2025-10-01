@@ -83,8 +83,8 @@ public class MemerotSelectionManager : MonoBehaviour
         watchVideoButton.interactable = notUnlocked;
         watchVideoButton.gameObject.SetActive(notUnlocked);
         nextButton.gameObject.SetActive(!notUnlocked);
-
-        if(PlayerPrefs.GetInt($"Memerot_{currentIndex}_Unlocked")==1)
+        buyButton.gameObject.SetActive(notUnlocked);
+        if (PlayerPrefs.GetInt($"Memerot_{currentIndex}_Unlocked")==1)
         {
             watchVideoButton.gameObject.SetActive(false);
             buyButton.gameObject.SetActive(false);

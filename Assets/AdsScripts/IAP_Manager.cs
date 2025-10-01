@@ -368,6 +368,7 @@ public class IAP_Manager : MonoBehaviour, IDetailedStoreListener
                         GameObject.FindObjectOfType<CharacterUnlockPanel>().OnIAPSuccess();
                     if (GameObject.FindObjectOfType<MemerotSelectionManager>())
                         GameObject.FindObjectOfType<MemerotSelectionManager>().UnlockCharacter();
+                    PlayerPrefs.SetInt("NoIdleAds", 1);
                 }
                 if (nonConsumableSucceededInapp.inAppType == InAppItemName.LasTralaleritos)
                 {
@@ -375,6 +376,7 @@ public class IAP_Manager : MonoBehaviour, IDetailedStoreListener
                         GameObject.FindObjectOfType<CharacterUnlockPanel>().OnIAPSuccess();
                     if (GameObject.FindObjectOfType<MemerotSelectionManager>())
                         GameObject.FindObjectOfType<MemerotSelectionManager>().UnlockCharacter();
+                    PlayerPrefs.SetInt("NoIdleAds", 1);
                 }
                 if (nonConsumableSucceededInapp.inAppType == InAppItemName.Medussi)
                 {
@@ -382,6 +384,7 @@ public class IAP_Manager : MonoBehaviour, IDetailedStoreListener
                         GameObject.FindObjectOfType<CharacterUnlockPanel>().OnIAPSuccess();
                     if (GameObject.FindObjectOfType<MemerotSelectionManager>())
                         GameObject.FindObjectOfType<MemerotSelectionManager>().UnlockCharacter();
+                    PlayerPrefs.SetInt("NoIdleAds", 1);
                 }
                 if (nonConsumableSucceededInapp.inAppType == InAppItemName.Combinasion)
                 {
@@ -389,6 +392,7 @@ public class IAP_Manager : MonoBehaviour, IDetailedStoreListener
                         GameObject.FindObjectOfType<CharacterUnlockPanel>().OnIAPSuccess();
                     if (GameObject.FindObjectOfType<MemerotSelectionManager>())
                         GameObject.FindObjectOfType<MemerotSelectionManager>().UnlockCharacter();
+                    PlayerPrefs.SetInt("NoIdleAds", 1);
                 }
                 if (nonConsumableSucceededInapp.inAppType == InAppItemName.Dinossauro)
                 {
@@ -396,6 +400,7 @@ public class IAP_Manager : MonoBehaviour, IDetailedStoreListener
                         GameObject.FindObjectOfType<CharacterUnlockPanel>().OnIAPSuccess();
                     if (GameObject.FindObjectOfType<MemerotSelectionManager>())
                         GameObject.FindObjectOfType<MemerotSelectionManager>().UnlockCharacter();
+                    PlayerPrefs.SetInt("NoIdleAds", 1);
                 }
                 if (nonConsumableSucceededInapp.inAppType == InAppItemName.Madundung)
                 {
@@ -403,6 +408,7 @@ public class IAP_Manager : MonoBehaviour, IDetailedStoreListener
                         GameObject.FindObjectOfType<CharacterUnlockPanel>().OnIAPSuccess();
                     if (GameObject.FindObjectOfType<MemerotSelectionManager>())
                         GameObject.FindObjectOfType<MemerotSelectionManager>().UnlockCharacter();
+                    PlayerPrefs.SetInt("NoIdleAds", 1);
                 }
                 if (nonConsumableSucceededInapp.inAppType == InAppItemName.Celestino)
                 {
@@ -410,6 +416,7 @@ public class IAP_Manager : MonoBehaviour, IDetailedStoreListener
                         GameObject.FindObjectOfType<CharacterUnlockPanel>().OnIAPSuccess();
                     if (GameObject.FindObjectOfType<MemerotSelectionManager>())
                         GameObject.FindObjectOfType<MemerotSelectionManager>().UnlockCharacter();
+                    PlayerPrefs.SetInt("NoIdleAds", 1);
                 }
                 if (nonConsumableSucceededInapp.inAppType == InAppItemName.Unlock_Everything)
                 {

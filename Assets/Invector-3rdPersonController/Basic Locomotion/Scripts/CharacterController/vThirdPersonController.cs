@@ -373,12 +373,38 @@ namespace Invector.vCharacterController
         }
         public void ApplyForce2()
         {
+            if(PlayerRides.instance)
+            {
+               if( PlayerRides.instance.riding)
+                {
+                    StartCoroutine(MoveBackwards());
+                    return;
+                }
+            }
             Rigidbody rb = GetComponent<Rigidbody>();
             if (rb != null)
             {
                 //    rb.AddForce(transform.up * forceAmount, ForceMode.VelocityChange);
                 rb.AddForce(-transform.forward * forceAmount, ForceMode.VelocityChange);
             }
+        }
+        public float backwardDistance = 100f;
+        public float duration = 2f;
+        private IEnumerator MoveBackwards()
+        {
+            Vector3 startPos = transform.position;
+            Vector3 endPos = startPos - transform.forward * backwardDistance;
+            float elapsed = 0f;
+
+            while (elapsed < duration)
+            {
+                transform.position = Vector3.Lerp(startPos, endPos, elapsed / duration);
+                elapsed += Time.deltaTime;
+                yield return null;
+            }
+
+            transform.position = endPos;
+
         }
         #endregion
     }

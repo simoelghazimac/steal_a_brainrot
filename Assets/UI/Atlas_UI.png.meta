@@ -1491,10 +1491,10 @@ TextureImporter:
       name: Atlas_UI_VideoIcon2
       rect:
         serializedVersion: 2
-        x: 2861
-        y: 453
-        width: 320
-        height: 360
+        x: 3406
+        y: 300
+        width: 138
+        height: 157
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1512,10 +1512,10 @@ TextureImporter:
       name: Atlas_UI_BlueBtn2
       rect:
         serializedVersion: 2
-        x: 2193
-        y: 329
-        width: 384
-        height: 139
+        x: 28
+        y: 1076
+        width: 472
+        height: 167
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1533,12 +1533,12 @@ TextureImporter:
       name: Atlas_UI_GreenSquare
       rect:
         serializedVersion: 2
-        x: 3406
-        y: 302
-        width: 365
-        height: 346
+        x: 3623
+        y: 298
+        width: 185
+        height: 178
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -1546,6 +1546,195 @@ TextureImporter:
       bones: []
       spriteID: 07be9aa0db3852846a193efa8c08d696
       internalID: -430761205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_UI_Dragon_1
+      rect:
+        serializedVersion: 2
+        x: 3615
+        y: 611
+        width: 205
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02101b05e95b1074aacafd8ea63a776e
+      internalID: 1824121718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_UI_Dragon_2
+      rect:
+        serializedVersion: 2
+        x: 3565
+        y: 1173
+        width: 167
+        height: 197
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9c0ff291d3903d4991755741ff72b3a
+      internalID: -142808389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_UI_Dragon_3
+      rect:
+        serializedVersion: 2
+        x: 3661
+        y: 821
+        width: 164
+        height: 173
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9af86f163d4c1c44fa7bac30c40c74ad
+      internalID: -509171487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_UI_ChineseDragon
+      rect:
+        serializedVersion: 2
+        x: 3581
+        y: 1038
+        width: 226
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac029cefef17b8543a0ddad8db2aedea
+      internalID: 589669726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_UI_SpinBtn
+      rect:
+        serializedVersion: 2
+        x: 2723
+        y: 287
+        width: 153
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec09e2e09c93b7544b2665a203439275
+      internalID: 697839979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_UI_AdsDelay
+      rect:
+        serializedVersion: 2
+        x: 2940
+        y: 324
+        width: 170
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c4e9bdd181f77645af09e85a80ba943
+      internalID: -1257922965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_UI_2x
+      rect:
+        serializedVersion: 2
+        x: 3127
+        y: 321
+        width: 175
+        height: 173
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0d24d0ffb4d2af4c941eb7430ff8250
+      internalID: 74097564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_UI_UnRide
+      rect:
+        serializedVersion: 2
+        x: 3414
+        y: 787
+        width: 232
+        height: 237
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ea5903c18facff4a9bf21c64958abd3
+      internalID: -1770646948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_UI_Cross2
+      rect:
+        serializedVersion: 2
+        x: 3308
+        y: 338
+        width: 60
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abb0aaad8ca072c49b26d56f0dde2a17
+      internalID: -25187297
       vertices: []
       indices: 
       edges: []
@@ -1561,8 +1750,10 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      Atlas_UI_2x: 74097564
       Atlas_UI_AD: -1863506260
       Atlas_UI_Accept: -680087142
+      Atlas_UI_AdsDelay: -1257922965
       Atlas_UI_Attack: -690444781
       Atlas_UI_BackHouse: -1546049844
       Atlas_UI_BagBtn: 156815201
@@ -1573,6 +1764,7 @@ TextureImporter:
       Atlas_UI_BluePanel2: 983866418
       Atlas_UI_BlueSquare: -730804652
       Atlas_UI_Buy: 1456976936
+      Atlas_UI_ChineseDragon: 589669726
       Atlas_UI_Coin: 2040228265
       Atlas_UI_Coins1: 27425900
       Atlas_UI_Coins2: -2080277286
@@ -1580,7 +1772,11 @@ TextureImporter:
       Atlas_UI_Coins4: -317163015
       Atlas_UI_Coins5: 1415539544
       Atlas_UI_Cross: 537520134
+      Atlas_UI_Cross2: -25187297
       Atlas_UI_Day: 510056575
+      Atlas_UI_Dragon_1: 1824121718
+      Atlas_UI_Dragon_2: -142808389
+      Atlas_UI_Dragon_3: -509171487
       Atlas_UI_Exit: 1813895579
       Atlas_UI_FreeCash: 873097155
       Atlas_UI_Get3x: -497928638
@@ -1620,9 +1816,11 @@ TextureImporter:
       Atlas_UI_SliderGreen: -1565334432
       Atlas_UI_SliderYellow: -1878164731
       Atlas_UI_Sound: 723978677
+      Atlas_UI_SpinBtn: 697839979
       Atlas_UI_SquareBtn: -1000800673
       Atlas_UI_Treasure1: -157198997
       Atlas_UI_Treasure2: 409445766
+      Atlas_UI_UnRide: -1770646948
       Atlas_UI_VerticalPanel: 1639536674
       Atlas_UI_VideoIcon: -1495043814
       Atlas_UI_VideoIcon2: 312392687

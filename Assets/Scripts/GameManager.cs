@@ -28,8 +28,11 @@ public class GameManager : MonoBehaviour
     public BoysMaterials[] boysMaterials;
    
     public int selectedAvatarIndex = 0;
+    public static GameManager instance;
     private void Awake()
     {
+        if(instance==null)
+            instance = this;
         if (PlayerPrefs.GetString("Avatar") == "Boy")
         {
             boyPlayer.SetActive(true);

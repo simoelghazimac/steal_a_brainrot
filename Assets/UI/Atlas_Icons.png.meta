@@ -236,7 +236,7 @@ TextureImporter:
         width: 924
         height: 659
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -244,6 +244,48 @@ TextureImporter:
       bones: []
       spriteID: f833c5323ac332d43b0af7c8fa7647be
       internalID: -625177832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Icons_Gift
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 1488
+        width: 172
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b7963a6b7b6c8d4fa4cc9a9fe0f505b
+      internalID: -1925852414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Icons_Arrow
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 1385
+        width: 86
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83bd92eadff541e4d8595b4d60912eca
+      internalID: -515212550
       vertices: []
       indices: 
       edges: []
@@ -259,10 +301,12 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      Atlas_Icons_Arrow: -515212550
       Atlas_Icons_Axe: -2024916539
       Atlas_Icons_BG: -625177832
       Atlas_Icons_BaseballBat: 337324922
       Atlas_Icons_Baton: 1531595299
+      Atlas_Icons_Gift: -1925852414
       Atlas_Icons_Katana: -5056527
       Atlas_Icons_Machete: -2091485731
   mipmapLimitGroupName: 
