@@ -138,7 +138,17 @@ public class Ads_Manager : MonoBehaviour
 
     public long drainrot_revenue_multiplier=1;
     public bool drainrot_needBanner=true;
+    public bool drainrot_need_rides = false;
+    public bool drainrot_need_spin_wheel = false;
+    public bool drainrot_need_free_brainrots = false;
+    public bool drainrot_need_new_ads_btns = false;
+
+    public long drainrot_video_loading_time = 2;
+
+
+
     private int currentOccurrance = 1;
+
 
     void Awake()
     {

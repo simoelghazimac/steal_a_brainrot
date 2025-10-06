@@ -15,6 +15,10 @@ public class Pickup : MonoBehaviour
 
     private void Start()
     {
+        if (Ads_Manager.instance)
+        {
+            timeToShowVideo = Ads_Manager.instance.drainrot_video_loading_time;
+        }
         currentTime = timeToShowVideo;
         if(PlayerPrefs.GetInt("ItemUnlocked_" + pickupName)==1)
         {

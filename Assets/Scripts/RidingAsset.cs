@@ -18,6 +18,10 @@ public class RidingAsset : MonoBehaviour
 
     void Start()
     {
+        if(Ads_Manager.instance)
+        {
+            timer = Ads_Manager.instance.drainrot_video_loading_time;
+        }    
         videosWatched = PlayerPrefs.GetInt(GetKey(), 0);
 
         if (IsUnlocked())

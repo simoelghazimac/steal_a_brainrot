@@ -27,6 +27,7 @@ public class UIManager : MonoBehaviour
     public GameObject characterUnlockPanel;
     public GameObject boyCollection, girlCollection;
     public Text adDurationText;
+    public GameObject bonusText;
 
     Ads_Manager ads;
     public string sceneNameToLoad;

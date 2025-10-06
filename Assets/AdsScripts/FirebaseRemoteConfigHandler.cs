@@ -31,6 +31,15 @@ namespace Firebase.Sample.Analytics
         [SerializeField] string drainrot_revenue_multiplier;
         [SerializeField] string drainrot_needBanner;
 
+        [SerializeField] string drainrot_need_rides;
+        [SerializeField] string drainrot_need_spin_wheel;
+        [SerializeField] string drainrot_need_free_brainrots;
+        [SerializeField] string drainrot_need_new_ads_btns;
+
+        [SerializeField] string drainrot_video_loading_time;
+
+
+        
 
 
         //[SerializeField] string AdsEnable;
@@ -160,6 +169,14 @@ namespace Firebase.Sample.Analytics
             Ads_Manager.instance.drainrotNeedAppOpen = RemoteConfig.FirebaseRemoteConfig.DefaultInstance.GetValue(drainrotNeedAppOpen).BooleanValue;
             Ads_Manager.instance.drainrot_revenue_multiplier = RemoteConfig.FirebaseRemoteConfig.DefaultInstance.GetValue(drainrot_revenue_multiplier).LongValue;
             Ads_Manager.instance.drainrot_needBanner = RemoteConfig.FirebaseRemoteConfig.DefaultInstance.GetValue(drainrot_needBanner).BooleanValue;
+
+            Ads_Manager.instance.drainrot_need_rides = RemoteConfig.FirebaseRemoteConfig.DefaultInstance.GetValue(drainrot_need_rides).BooleanValue;
+            Ads_Manager.instance.drainrot_need_spin_wheel = RemoteConfig.FirebaseRemoteConfig.DefaultInstance.GetValue(drainrot_need_spin_wheel).BooleanValue;
+            Ads_Manager.instance.drainrot_need_free_brainrots = RemoteConfig.FirebaseRemoteConfig.DefaultInstance.GetValue(drainrot_need_free_brainrots).BooleanValue;
+            Ads_Manager.instance.drainrot_need_new_ads_btns = RemoteConfig.FirebaseRemoteConfig.DefaultInstance.GetValue(drainrot_need_new_ads_btns).BooleanValue;
+
+            Ads_Manager.instance.drainrot_video_loading_time = RemoteConfig.FirebaseRemoteConfig.DefaultInstance.GetValue(drainrot_video_loading_time).LongValue;
+
         }
     }
 }

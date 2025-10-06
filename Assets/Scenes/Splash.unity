@@ -448,6 +448,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 459081854400306098, guid: b038ca89d1001dd498bf39b2c03014a2, type: 3}
+      propertyPath: drainrot_need_rides
+      value: drainrot_need_rides
+      objectReference: {fileID: 0}
+    - target: {fileID: 459081854400306098, guid: b038ca89d1001dd498bf39b2c03014a2, type: 3}
+      propertyPath: drainrot_need_spin_wheel
+      value: drainrot_need_spin_wheel
+      objectReference: {fileID: 0}
+    - target: {fileID: 459081854400306098, guid: b038ca89d1001dd498bf39b2c03014a2, type: 3}
+      propertyPath: drainrot_need_new_ads_btns
+      value: drainrot_need_new_ads_btns
+      objectReference: {fileID: 0}
+    - target: {fileID: 459081854400306098, guid: b038ca89d1001dd498bf39b2c03014a2, type: 3}
+      propertyPath: drainrot_need_free_brainrots
+      value: drainrot_need_free_brainrots
+      objectReference: {fileID: 0}
     - target: {fileID: 825035566505390356, guid: b038ca89d1001dd498bf39b2c03014a2, type: 3}
       propertyPath: isAdmobBanner
       value: 0
