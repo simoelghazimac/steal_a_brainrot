@@ -34,6 +34,16 @@ namespace Invector.vCharacterController.AI
             StartCoroutine(FindTarget());
             StartCoroutine(DestinationBehaviour());
         }
+        void OnEnable()
+        {
+            base.Start();
+            ignorePatrolTimer = -1f;
+            moveToDestination = transform.position;
+            Init();
+            StartCoroutine(StateRoutine());
+            StartCoroutine(FindTarget());
+            StartCoroutine(DestinationBehaviour());
+        }
 
         protected void FixedUpdate()
         {

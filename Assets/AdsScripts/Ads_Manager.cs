@@ -142,6 +142,7 @@ public class Ads_Manager : MonoBehaviour
     public bool drainrot_need_spin_wheel = false;
     public bool drainrot_need_free_brainrots = false;
     public bool drainrot_need_new_ads_btns = false;
+    public bool drainrot_need_plants_data = false;
 
     public long drainrot_video_loading_time = 2;
 

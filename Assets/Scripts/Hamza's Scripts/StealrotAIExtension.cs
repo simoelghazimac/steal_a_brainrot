@@ -65,10 +65,10 @@ public class StealrotAIExtension : MonoBehaviour
         {
             if(GetComponent<vSimpleMeleeAI_Controller>())
             {
-                GetComponent<vSimpleMeleeAI_Controller>().patrolSpeed = 7f;
-                GetComponent<vSimpleMeleeAI_Controller>().wanderSpeed = 7f;
-                GetComponent<vSimpleMeleeAI_Controller>().chaseSpeed = 7f;
-                GetComponent<vSimpleMeleeAI_Controller>().strafeSpeed = 7f;
+                GetComponent<vSimpleMeleeAI_Controller>().patrolSpeed = 1f;
+                GetComponent<vSimpleMeleeAI_Controller>().wanderSpeed = 1f;
+                GetComponent<vSimpleMeleeAI_Controller>().chaseSpeed = 1f;
+                GetComponent<vSimpleMeleeAI_Controller>().strafeSpeed = 1f;
             }
             return;
         }

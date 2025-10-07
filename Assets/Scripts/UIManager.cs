@@ -184,6 +184,22 @@ public class UIManager : MonoBehaviour
         }
         AIStealingManager.instance.RefreshHouseObjectList();   //yo
     }
+
+    public void BrainrotOwned(Brainrot DiedBrainrot)
+    {
+        DiedBrainrot.GetComponent<Brainrot>().BuyCharacter();
+        DiedBrainrot.GetComponent<Brainrot>().EnableTriggerCollider(false);
+        buyBrainrot.SetActive(false);
+        //long temp = PriceManager.instance.GetPlayerCurrency() - Player.instance.currentBrainrot.GetComponent<Brainrot>().priceValue;
+        // PriceManager.instance.SetCurrencyAfterBuy(temp);
+        if (AudioManager.instance)
+        {
+            AudioManager.instance.PlayGenericSound(AudioManager.instance.positiveSfx);
+        }
+
+        AIStealingManager.instance.RefreshHouseObjectList();
+    }
+
     public void SellBrainrot()
     {
         var brainrot = Player.instance.currentBrainrot.GetComponent<Brainrot>();

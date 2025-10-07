@@ -10435,6 +10435,8 @@ MonoBehaviour:
   moneyGenerationText: {fileID: 543116720984277779}
   generatedMoneyText: {fileID: 5127081982719793979}
   moveSpeed: 2
+  pointA: {fileID: 0}
+  pointBName: pointB
   pointC: {fileID: 0}
   triggerCollider: {fileID: 1383827517959636428}
   moneyGeneratedCollider: {fileID: 2637121686490714737}
@@ -10450,6 +10452,9 @@ MonoBehaviour:
   sold: 0
   PlayerTookBack: 0
   inmyhouse: 0
+  maxHealth: 500
+  currentHealth: 0
+  healthFillImage: {fileID: 0}
 --- !u!114 &7225994157119909533
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -457,8 +457,16 @@ PrefabInstance:
       value: drainrot_need_spin_wheel
       objectReference: {fileID: 0}
     - target: {fileID: 459081854400306098, guid: b038ca89d1001dd498bf39b2c03014a2, type: 3}
+      propertyPath: drainrot_need_plants_data
+      value: drainrot_need_plants_data
+      objectReference: {fileID: 0}
+    - target: {fileID: 459081854400306098, guid: b038ca89d1001dd498bf39b2c03014a2, type: 3}
       propertyPath: drainrot_need_new_ads_btns
       value: drainrot_need_new_ads_btns
+      objectReference: {fileID: 0}
+    - target: {fileID: 459081854400306098, guid: b038ca89d1001dd498bf39b2c03014a2, type: 3}
+      propertyPath: drainrot_video_loading_time
+      value: drainrot_video_loading_time
       objectReference: {fileID: 0}
     - target: {fileID: 459081854400306098, guid: b038ca89d1001dd498bf39b2c03014a2, type: 3}
       propertyPath: drainrot_need_free_brainrots

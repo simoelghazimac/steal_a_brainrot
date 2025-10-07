@@ -236,7 +236,7 @@ TextureImporter:
         width: 124
         height: 117
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -244,6 +244,69 @@ TextureImporter:
       bones: []
       spriteID: 66fbd2a0089fa3b478e04553f856f387
       internalID: 243480850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Inapp_Cross2
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 135
+        width: 105
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa814b66923e3cd40b9dc2920ef99294
+      internalID: 581233747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Inapp_GetNow
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 281
+        width: 572
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5be013f70d0cfcf4699ef47927fad23c
+      internalID: -1140340403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Inapp_Hand
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 157
+        width: 154
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d727f7e62f8d3fb478eff23f951c4553
+      internalID: -2010392495
       vertices: []
       indices: 
       edges: []
@@ -261,6 +324,9 @@ TextureImporter:
     nameFileIdTable:
       Atlas_Inapp_BuyNow: 643096626
       Atlas_Inapp_Cross: 1662097665
+      Atlas_Inapp_Cross2: 581233747
+      Atlas_Inapp_GetNow: -1140340403
+      Atlas_Inapp_Hand: -2010392495
       Atlas_Inapp_Knob: 243480850
       Atlas_Inapp_SpinBtn: -1071225766
       Atlas_Inapp_SpinWheel: -1300945570

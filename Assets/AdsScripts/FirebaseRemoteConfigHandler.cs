@@ -36,6 +36,9 @@ namespace Firebase.Sample.Analytics
         [SerializeField] string drainrot_need_free_brainrots;
         [SerializeField] string drainrot_need_new_ads_btns;
 
+        [SerializeField] string drainrot_need_plants_data;
+
+
         [SerializeField] string drainrot_video_loading_time;
 
 
@@ -174,6 +177,9 @@ namespace Firebase.Sample.Analytics
             Ads_Manager.instance.drainrot_need_spin_wheel = RemoteConfig.FirebaseRemoteConfig.DefaultInstance.GetValue(drainrot_need_spin_wheel).BooleanValue;
             Ads_Manager.instance.drainrot_need_free_brainrots = RemoteConfig.FirebaseRemoteConfig.DefaultInstance.GetValue(drainrot_need_free_brainrots).BooleanValue;
             Ads_Manager.instance.drainrot_need_new_ads_btns = RemoteConfig.FirebaseRemoteConfig.DefaultInstance.GetValue(drainrot_need_new_ads_btns).BooleanValue;
+
+            Ads_Manager.instance.drainrot_need_plants_data = RemoteConfig.FirebaseRemoteConfig.DefaultInstance.GetValue(drainrot_need_plants_data).BooleanValue;
+
 
             Ads_Manager.instance.drainrot_video_loading_time = RemoteConfig.FirebaseRemoteConfig.DefaultInstance.GetValue(drainrot_video_loading_time).LongValue;
 

@@ -363,12 +363,6 @@ namespace Invector.vCharacterController
         public float forceAmount = 20f;
         public void ApplyForce()
         {
-            //Rigidbody rb = GetComponent<Rigidbody>();
-            //if (rb != null)
-            //{
-            ////    rb.AddForce(transform.up * forceAmount, ForceMode.VelocityChange);
-            //    rb.AddForce(-transform.forward * forceAmount, ForceMode.VelocityChange);
-            //}
             Invoke("ApplyForce2", 0.2f);
         }
         public void ApplyForce2()

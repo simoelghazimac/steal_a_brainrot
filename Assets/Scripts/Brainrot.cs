@@ -1,6 +1,7 @@
 using System.Collections;
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class Brainrot : MonoBehaviour
 {
@@ -28,8 +29,9 @@ public class Brainrot : MonoBehaviour
 
     [Header("           Movement")]
     public float moveSpeed = 2f;
-    private Transform pointA;
+    public Transform pointA;
     private Transform pointB;
+    public string pointBName;
     public Transform pointC; // assign in Inspector for bought destination
     Vector3 originalPosition;
 
@@ -60,6 +62,11 @@ public class Brainrot : MonoBehaviour
     public bool sold;                     //yo
     public bool PlayerTookBack;          //yo
     public bool inmyhouse;
+
+    [Header("           Health Related")]
+    public float maxHealth = 500f;
+    public float currentHealth;
+    public Image healthFillImage;
     private void Start()
     {
         //    moveSpeed = 30;
@@ -86,6 +93,23 @@ public class Brainrot : MonoBehaviour
         {
             Invoke("PlacedPurchasedCharacter", 2.0f);
         }
+
+        if(healthFillImage==null)
+        {
+            foreach (Transform child in transform)
+            {
+                if (child.name == "HealthImage")
+                {
+                    healthFillImage = child.gameObject.GetComponent<Image>();
+                    break; // stop once found
+                }
+            }
+        }
+
+
+        currentHealth = maxHealth;
+        UpdateHealthBar();
+        BrainrotManager.instance?.RegisterBrainrot(transform); // register with manager
     }
 
     void PlacedPurchasedCharacter()
@@ -184,10 +208,12 @@ public class Brainrot : MonoBehaviour
 
     void SetPoints()
     {
-        //   pointA = GameObject.Find("pointA").transform;
+        if(pointA==null)
+        {
+            pointA = GameObject.Find("pointA").transform;
+        }
         originalPosition = transform.position;
-        pointB = GameObject.Find("pointB").transform;
-        //    transform.position = pointA.position;
+        pointB = GameObject.Find(pointBName).transform;
         currentTarget = pointB;
     }
 
@@ -215,15 +241,7 @@ public class Brainrot : MonoBehaviour
         // If reached pointB, teleport back to original position
         if (Vector3.Distance(transform.position, pointB.position) < 0.05f)
         {
-            if (isLast)
-            {
-                PlayerPrefs.SetInt("LastReached", 1);
-                Invoke("TempMethod", 5.0f);
-            }
-            if (PlayerPrefs.GetInt("LastReached") == 1)
-            {
-                transform.position = originalPosition;
-            }
+            transform.position = pointA.position;
         }
     }
 
@@ -316,5 +334,40 @@ public class Brainrot : MonoBehaviour
             // wait 1 second before next generation
             yield return new WaitForSeconds(1f);
         }
+    }
+
+    public void TakeDamage(float amount)
+    {
+        currentHealth -= amount;
+
+        UpdateHealthBar();
+        if (currentHealth <= 0f)
+        {
+            Die();
+        }
+    }
+    void UpdateHealthBar()
+    {
+        if (healthFillImage)
+        {
+            float normalized = (float)currentHealth / maxHealth;
+            healthFillImage.fillAmount = normalized;
+
+            // Optional: Hide bar at full health
+            // healthFillImage.transform.parent.gameObject.SetActive(normalized < 1f);
+        }
+    }
+
+    void Die()
+    {
+        BrainrotManager.instance?.UnregisterBrainrot(transform);
+        // AIStealingManager.instance.RefreshHouseObjectList(); // update available objects
+        //Destroy(gameObject);
+        UIManager.instance.BrainrotOwned(GetComponent<Brainrot>());
+    }
+    void OnDisable()
+    {
+        if (BrainrotManager.instance != null)
+            BrainrotManager.instance.UnregisterBrainrot(transform);
     }
 }
